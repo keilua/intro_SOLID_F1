@@ -1,0 +1,14 @@
+{
+    "name": "f1-backend-refactor",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "start": "tsx src/app.ts",
+        "build": "tsc"
+    },
+    "devDependencies": {
+        "tsx": "^3.12.7",
+        "typescript": "^5.5.6"
+    }
+}
